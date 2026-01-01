@@ -1,0 +1,4 @@
+customer_id,age,vehicle_age,tenure_years,premium_amount,num_claims,late_payments,support_calls,vehicle_type,policy_package
+CUST201,34,2,3,780,0,0,1,car,Plus
+CUST202,47,5,4,1100,1,0,2,truck,Basic
+CUST203,26,1,1,420,0,1,0,motorbike,Basic

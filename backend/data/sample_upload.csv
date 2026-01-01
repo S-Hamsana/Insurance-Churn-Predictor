@@ -1,0 +1,4 @@
+customer_id,age,vehicle_type,policy_package,premium_amount,tenure_years
+CUST101,34,car,Plus,780,2
+CUST102,47,truck,Basic,1100,4
+CUST103,26,motorbike,Basic,420,1
